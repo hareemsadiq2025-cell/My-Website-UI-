@@ -1,0 +1,100 @@
+body{
+    background-image: linear-gradient(to top Right ,#8e44ad,#9b59b6,#7d5ba3,#df153a,#a020f0);
+    background-repeat: no-repeat;
+height: 937px;
+}
+.navbar{
+    display: flex;
+    margin-left: 30px;
+        color: white;
+
+}
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    margin-top: 45px;
+    font-size: 15px;
+}
+p{
+    color: rgb(53, 1, 53);
+}
+/* #logo{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+} */
+ li{
+    margin-left: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+cursor: pointer;
+font-size: 12px;
+ }
+ .sign{
+    margin-left: 100px;
+    color: white;
+ }
+ .sign1{
+    margin-left: 100px;
+        color: white;
+
+ }
+ #nav-btn{
+    border: 1px solid white;
+    background-color: transparent;
+    padding: 8px 15px 5px;
+    border-radius: 10px;
+        color: white;
+
+ }
+    #section-head{
+        color: white;
+        font-family: MV Boli;
+        font-size: 30px;
+        line-height: 26px;
+
+    }
+    #Join{
+        background-color:rgba(209, 14, 209, 0.616);
+        padding: 9px;
+        color: white;
+        font-size: 12px;
+        border: none;
+        border-radius: 5px;
+        margin-right: 20px;
+    }
+#Learn{
+    background-color: transparent;
+    color: white;
+        font-size: 12px;
+                padding: 9px;
+
+    border: 1px solid white;
+            border-radius: 5px;
+
+}
+img{
+    margin-left: 850px;
+    margin-bottom: 200px;
+    height: 300px;
+    margin-top: -200px;
+
+}
+.section{
+    margin-top: 200px;
+}
+#im1{
+    margin-left: 600px;
+margin-top: -1000px;
+
+
+}
+#im2{
+    margin-left: 1100px;
+    margin-top: -1000px;
+
+
+}
+h1{
+    color: rgb(12, 3, 51);
+}
